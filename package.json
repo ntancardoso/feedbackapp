@@ -10,7 +10,7 @@
   "devDependencies": {
     "@iconify/svelte": "^2.2.1",
     "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "^11.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^0.4.4",
     "@zerodevx/svelte-toast": "^0.7.2",
     "rollup": "^2.80.0",
@@ -26,6 +26,6 @@
     "uuid": "^14.0.0"
   },
   "overrides": {
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.1.3"
   }
 }
